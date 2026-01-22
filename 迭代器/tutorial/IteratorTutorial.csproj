@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyTitle>C# 迭代器教程</AssemblyTitle>
+    <AssemblyDescription>一个完整的C#迭代器教程，包含详细的概念说明、代码示例和演示程序</AssemblyDescription>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Copyright>Copyright © 2025</Copyright>
+    <ProjectGuid>{12345678-1234-1234-1234-123456789012}</ProjectGuid>
+    <StartupObject>IteratorTutorial.Program</StartupObject>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <DebugType>full</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" />
+    <None Include="IteratorConcepts.md" />
+    <None Include="task_plan.md" />
+  </ItemGroup>
+
+  <Target Name="CleanDocumentation" BeforeTargets="Clean">
+    <RemoveDir Directories="docs" />
+  </Target>
+
+</Project>

@@ -1,0 +1,47 @@
+# 忽略Visual Studio编译输出目录
+[Bb]in/
+[Oo]bj/
+
+# 忽略Visual Studio用户特定文件
+*.user
+*.userosscache
+*.sln.docstates
+
+# 忽略项目运行时的中间文件
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+bld/
+[Bb]uild/
+[Bb]uildOutput/
+
+# 忽略Visual Studio IDE相关目录与文件
+.vs/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 忽略NuGet包和恢复文件
+[Nn]u[Pp]ackages/
+*.nupkg
+packages/
+project.lock.json
+
+# 忽略日志和临时文件
+*.log
+*.tlog
+*.cache
+*.pdb
+*.ilk
+*.tmp
+*.csproj.user
+
+# 系统文件（如Mac）
+.DS_Store
+
+# 核心规则：不忽略所有的 .cs 和 .md 文件及其目录结构
+!*/**/*.cs
+!*/**/*.md
